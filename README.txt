@@ -1,4 +1,4 @@
-NEVEROWN — catálogo listo para GitHub Pages
+NEVEROWN — catálogo listo para GitHub Pagess
 
 1. Subí index.html, style.css, script.js y la carpeta img a tu repositorio.
 2. En GitHub: Settings > Pages > Deploy from a branch > main > / (root) > Save.
