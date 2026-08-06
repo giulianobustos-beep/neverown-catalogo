@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NeverOwn — catálogo de indumentaria Y2K / urbana.">
+  <title>NEVEROWN — Catálogo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">NEVER<span>OWN</span></a>
+    <nav>
+      <a href="#catalogo">CATÁLOGO</a>
+      <a href="#info">INFO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">NEVEROWN / 2026</p>
+      <h1>URBAN<br><em>ARCHIVE.</em></h1>
+      <p class="hero-copy">Y2K / STREETWEAR / SELECCIÓN CURADA</p>
+      <a class="hero-button" href="#catalogo">VER CATÁLOGO ↓</a>
+    </section>
+
+    <section id="catalogo" class="catalogo">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 — COLLECTION</p>
+          <h2>CATÁLOGO</h2>
+        </div>
+        <p class="count">05 ITEMS</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter active" data-filter="todos">TODOS</button>
+        <button class="filter" data-filter="remeras">REMERAS</button>
+        <button class="filter" data-filter="pantalones">PANTALONES</button>
+      </div>
+
+      <div class="grid">
+        <article class="product" data-category="remeras" data-name="Remera Inner" data-size="XL" data-price="$50.000" data-image="img/remera-inner.png">
+          <button class="product-image" aria-label="Ver Remera Inner">
+            <img src="img/remera-inner.png" alt="Remera Inner">
+            <span class="view">VER →</span>
+          </button>
+          <div class="product-info">
+            <div><span class="category">REMERA</span><h3>INNER</h3></div>
+            <strong>$50.000</strong>
+          </div>
+          <p class="sizes">TALLE XL</p>
+        </article>
+
+        <article class="product" data-category="remeras" data-name="Remera Silk Negra" data-size="L" data-price="$30.000" data-image="img/remera-silk-negra.png">
+          <button class="product-image" aria-label="Ver Remera Silk Negra">
+            <img src="img/remera-silk-negra.png" alt="Remera Silk Negra">
+            <span class="view">VER →</span>
+          </button>
+          <div class="product-info">
+            <div><span class="category">REMERA</span><h3>SILK NEGRA</h3></div>
+            <strong>$30.000</strong>
+          </div>
+          <p class="sizes">TALLE L</p>
+        </article>
+
+        <article class="product" data-category="pantalones" data-name="Pantalón LUC" data-size="44" data-price="$30.000" data-image="img/pantalon-luc.png">
+          <button class="product-image" aria-label="Ver Pantalón LUC">
+            <img src="img/pantalon-luc.png" alt="Pantalón LUC">
+            <span class="view">VER →</span>
+          </button>
+          <div class="product-info">
+            <div><span class="category">PANTALÓN</span><h3>LUC</h3></div>
+            <strong>$30.000</strong>
+          </div>
+          <p class="sizes">TALLE 44</p>
+        </article>
+
+        <article class="product" data-category="pantalones" data-name="Pantalón OIZ" data-size="42" data-price="$30.000" data-image="img/pantalon-oiz.png">
+          <button class="product-image" aria-label="Ver Pantalón OIZ">
+            <img src="img/pantalon-oiz.png" alt="Pantalón OIZ">
+            <span class="view">VER →</span>
+          </button>
+          <div class="product-info">
+            <div><span class="category">PANTALÓN</span><h3>OIZ</h3></div>
+            <strong>$30.000</strong>
+          </div>
+          <p class="sizes">TALLE 42</p>
+        </article>
+
+        <article class="product" data-category="remeras" data-name="Remera Arrow MyG" data-size="L, XL" data-price="$30.000" data-image="img/remera-arrow-myg.png">
+          <button class="product-image" aria-label="Ver Remera Arrow MyG">
+            <img src="img/remera-arrow-myg.png" alt="Remera Arrow MyG">
+            <span class="view">VER →</span>
+          </button>
+          <div class="product-info">
+            <div><span class="category">REMERA</span><h3>ARROW MyG</h3></div>
+            <strong>$30.000</strong>
+          </div>
+          <p class="sizes">TALLES L / XL</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="info" class="info">
+      <div>
+        <p class="eyebrow">02 — NEVEROWN</p>
+        <h2>VESTITE<br><em>DISTINTO.</em></h2>
+      </div>
+      <div class="info-copy">
+        <p>Catálogo online de NeverOwn. Consultá disponibilidad, talles y formas de entrega directamente por WhatsApp.</p>
+        <!-- REEMPLAZÁ EL NÚMERO DEL BOTÓN POR TU WHATSAPP -->
+        <a class="whatsapp" href="https://wa.me/5490000000000" target="_blank" rel="noopener">WHATSAPP ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© NEVEROWN 2026</span>
+    <span>Y2K / URBAN</span>
+  </footer>
+
+  <div class="modal" aria-hidden="true">
+    <button class="close" aria-label="Cerrar">×</button>
+    <div class="modal-inner">
+      <img id="modal-img" src="" alt="">
+      <div class="modal-data">
+        <p class="eyebrow">NEVEROWN / ITEM</p>
+        <h2 id="modal-name"></h2>
+        <p id="modal-size"></p>
+        <strong id="modal-price"></strong>
+        <a id="modal-wa" class="whatsapp" href="#" target="_blank" rel="noopener">CONSULTAR ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
