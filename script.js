@@ -6,7 +6,7 @@ const modalPrice = document.querySelector('#modal-price');
 const modalWa = document.querySelector('#modal-wa');
 
 // REEMPLAZÁ ESTE NÚMERO POR TU WHATSAPP, con código de país y sin + ni espacios.
-const WHATSAPP = '5490000000000';
+const WHATSAPP = '5491123450764';
 
 document.querySelectorAll('.product').forEach(card => {
   card.querySelector('.product-image').addEventListener('click', () => {
